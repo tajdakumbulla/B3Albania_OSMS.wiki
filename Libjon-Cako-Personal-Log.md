@@ -20,7 +20,7 @@
 
 ***
 
-# WEEK 3 (26/03/2019 - 02//04/2019)
+# WEEK 3 (26/03/2019 - 02/04/2019)
 
 > 1. We discussed all together for the work each one have done until now for the requirement specification document.
 > 1. I had to do the Domain Requirements.
