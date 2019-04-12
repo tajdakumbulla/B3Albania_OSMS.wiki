@@ -44,6 +44,8 @@
 
 > 1. I studied about ERD diagram.
 > 1. ERD diagram means Entity Relationship Diagram.It is a type of structural diagram for use in database design.
+> 1. We need to create the database because is a collection of information that is organized so that it can easily be 
+  accessed, managed, and updated.
 > 1. I started to build it.
 
 ***
