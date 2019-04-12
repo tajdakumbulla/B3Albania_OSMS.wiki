@@ -2,17 +2,17 @@
 1. We discussed about the pre-tasks that was assigned to each of the group member. Everyone took over to do the task assigned to him. Tajda has updated the tasks in Trello board.
 
 To see the progress of each member on the task cards you can follow the links below:
-        * DFD: [Tajda Kumbulla & Andi Shalzi](https://trello.com/c/00OdAV3u)
-        * ERD: [Libjon Cako & Tajda Kumbulla](https://trello.com/c/h04kPItT)
-        * Activity Diagram: [Andi Shalzi](https://trello.com/c/1t8DvOGa)
-        * Swimlane Diagram: [Greta Daci](https://trello.com/c/bV1NlVPz)
-        * State Diagram: [Kendi Hasko](https://trello.com/c/U1dCpUrz) 
-        * Sequence Diagram: [Tajda Kumbulla](https://trello.com/c/4af41tLX)
-        * Collaboration Diagram:[Mario Kcira](https://trello.com/c/afjkP9Gq)
-        * Class Diagram: [Tajda Kumbulla](https://trello.com/c/aEH3To0o)
-        * Object Diagram: [Andi Shalzi](https://trello.com/c/kZC0N14D)
-        * Component Diagram: [Greta Daci](https://trello.com/c/xqQoyH97)
-        * Deployment Diagram: [Tajda Kumbulla](https://trello.com/c/D9LlZ7bz)
+  * DFD: [Tajda Kumbulla & Andi Shalzi](https://trello.com/c/00OdAV3u)
+  * ERD: [Libjon Cako & Tajda Kumbulla](https://trello.com/c/h04kPItT)
+  * Activity Diagram: [Andi Shalzi](https://trello.com/c/1t8DvOGa)
+  * Swimlane Diagram: [Greta Daci](https://trello.com/c/bV1NlVPz)
+  * State Diagram: [Kendi Hasko](https://trello.com/c/U1dCpUrz)
+  * Sequence Diagram: [Tajda Kumbulla](https://trello.com/c/4af41tLX)
+  * Collaboration Diagram:[Mario Kcira](https://trello.com/c/afjkP9Gq)
+  * Class Diagram: [Tajda Kumbulla](https://trello.com/c/aEH3To0o)
+  * Object Diagram: [Andi Shalzi](https://trello.com/c/kZC0N14D)
+  * Component Diagram: [Greta Daci](https://trello.com/c/xqQoyH97)
+  * Deployment Diagram: [Tajda Kumbulla](https://trello.com/c/D9LlZ7bz)
 
 ***
 
