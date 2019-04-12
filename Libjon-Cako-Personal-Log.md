@@ -2,7 +2,7 @@
 * The group was created and Tajda Kumbulla was chosen as the team leader and we decided that we can talk always via the "WHATSAPP" group.
 * We discussed about many project ideas and then we decided to find clients and to do the project in order of their real requirements
 * Separation of duties was done.
-* I responsible for the researches and the tester related to the project.
+* I am responsible for the researches and the tester related to the project.
 
 # WEEK 2 (19 03 2019 26 03 2019)
 *During this week Tajda found the client.
