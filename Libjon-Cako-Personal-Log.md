@@ -24,7 +24,7 @@
 
 > 1. We discussed all together for the work each one have done until now for the requirement specification document.
 > 1. I had to do the Domain Requirements.
-> 1. Domain requirements  reflect the environment in which the system operates. They are important because they often reflect fundamentals of the application domain. If these requirements are not satisfied, it may be impossible to make the system work satisfactorily.
+
 
 ***
 
