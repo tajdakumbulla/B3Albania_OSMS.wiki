@@ -4,7 +4,7 @@
 2.It was decided that we will do the project about that client. We will make a Online Shop management System which include the e-commerce and the management system.
 
 3.We received the client email with her requirements.  
-![The client request](https://drive.google.com/file/d/1HumMRHmgSXYyo0jUA68v5GxFJ_Mx4CKh/view?usp=sharing)
+[The client request](https://drive.google.com/file/d/1HumMRHmgSXYyo0jUA68v5GxFJ_Mx4CKh/view?usp=sharing)
 
 4.Tajda opened the trello board which you can find below: [Trello board](https://trello.com/b/Jpmku3GS)
 
