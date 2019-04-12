@@ -31,9 +31,7 @@
 # WEEK 4 (02/04/2019 - 09/04/2019)
  
 > 1. We decided to use Laravel framework with MVC pattern.
-> 1. I searched about Laravel framework. It is a free, open-source PHP web framework.
-> 1. MVC pattern means Model–View–Controller is an architectural pattern commonly used for developing user interfaces that 
-    divides an application into three interconnected parts.
+> 1. I searched about Laravel framework. 
 > 1. We made a pre-separation of the work for the UML and other diagram design.
 > 1. I am responsible about ERD diagram.
 
@@ -43,9 +41,6 @@
 # WEEK 5 (09/04/2019 - 16/04-2019)
 
 > 1. I studied about ERD diagram.
-> 1. ERD diagram means Entity Relationship Diagram.It is a type of structural diagram for use in database design.
-> 1. We need to create the database because is a collection of information that is organized so that it can easily be 
-  accessed, managed, and updated.
 > 1. I started to build it.
 
 ***
