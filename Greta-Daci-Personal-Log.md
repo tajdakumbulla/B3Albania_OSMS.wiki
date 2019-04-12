@@ -3,7 +3,7 @@
 * We decided to use "WhatsApp" as a form of communication between us. 
 * There were discussions about the project ideas and how to find a real client to make the project more applicable to others.
 * It was done the separation of the duties that each have to do during the analysis process.
--I am going to do the researches and the tester related to the project.
+* -I am going to do the researches and the tester related to the project.
 ***
 
 
