@@ -43,7 +43,7 @@ This week, the work was done as following:
 
 * There were discussions about the pre-tasks that are assigned to each of the group member. 
 * The pre-tasks were uploaded to the "Trello" board by Tajda.
-* I read articles on the internet about the swimlane diagram, what is and what is needed for and now I am working on it.
+* I read articles on the internet about the swimlane diagram, what is/what is needed for, and now I am working on it.
 
 
 
