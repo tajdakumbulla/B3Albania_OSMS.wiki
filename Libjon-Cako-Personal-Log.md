@@ -7,7 +7,7 @@
 
 # WEEK 2 (19 03 2019 26 03 2019)
 * We decided that we will create an Online Shop Management System which include the e-commerce and the management system.
-* It the name of the project will be B3Albania_OSMS.
+* The name of the project will be B3Albania_OSMS.
 * Tajda Kumbulla founded the client and we decided that she will keep the contacts with her.
 * We received the client email with her requirements.
 * The requirement specification document was separated to each member.
