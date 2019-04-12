@@ -9,7 +9,7 @@
 * We will create an Online Shop Management System 
 * B3Albania_OSMS will be the name of the project.
 * We received the client email and his/her requirements.
-* The requirement specification document was separated to each member.
+* Every member took his/her requirement specification document.
 * I am going to do the Domain Requirements.
 
 # WEEK 3 (26/03/2019 - 02//04/2019)
