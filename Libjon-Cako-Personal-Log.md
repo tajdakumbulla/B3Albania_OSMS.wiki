@@ -23,4 +23,4 @@
 
 # WEEK 5 (09/04/2019 - 16/04-2019)
 * Pre-tasks were uploaded to "Trello".
-* I studied about ERD diagram and now i am working on it.
+* I studied about ERD diagram and i will build it.
