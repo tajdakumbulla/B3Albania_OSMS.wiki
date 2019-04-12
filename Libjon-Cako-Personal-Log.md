@@ -23,6 +23,5 @@
 * I am responsible about ERD diagram.
 
 # WEEK 5 (09/04/2019 - 16/04-2019)
-* We had discussions about the pre-tasks that are assigned to each of the group member.
 * Pre-tasks were uploaded to "Trello".
 * I studied about ERD diagram and now i am working on it.
