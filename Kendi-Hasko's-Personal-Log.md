@@ -17,3 +17,27 @@
 * The client send to us an email with the requirements.
 * The requirement specification document was separated to each member.
 * My duty is to take care of the Non-Functional requirements along with Mario Kcira.
+
+
+# WEEK 3 (26/03/2019 - 02/04/2019)
+
+* The requirement document was created, based on each member's duties.
+* We updated our work with ideas suggested from the group members.
+* I was in charge of doing **the Non-Functional Requirements**.Each aspect of the Non-Functional Requirements was simplified into a checklist on "Trello" , and divided in half for me and Mario.Each took care of its tasks.
+
+
+# WEEK FOUR (02/04/2019 - 09/04/2019)
+
+* It was decided to use **Laravel framework with MVC pattern** (model view control).
+* Discussed about the schemas and diagrams.
+* I researched the Laravel framework with MVC pattern.
+* A separation of the work was done for the UML and the other diagram design.
+* I am responsible for the **State Diagram**.
+
+
+# WEEK FIVE (09/04/2019 - 16/04-2019)
+
+* There were discussions about the pre-tasks that are assigned to each of the group member.
+* The pre-tasks were uploaded to the "Trello" board by Tajda.
+* I researched the State Diagram , the concept, its functionality and use.
+* Currently working on my tasks.
