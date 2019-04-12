@@ -1,3 +1,17 @@
+# WEEK THREE (26/03/2019 - 02//04/2019)
+1. We discussed all together for the work each one have done until now for the requirement specification document. 
+
+2. Updated our work with ideas suggested from the group members.
+
+3. Each task was finished you can find the detailed work for each member task card below:
+    * [Andi Shalzi ](https://trello.com/c/TklaZ6A0) 
+    * [Greta Daci](https://trello.com/c/fnNkQdGK)
+    * [Kendi Hasko & Mario Kcira](https://trello.com/c/N6XxedwW)
+    * [Libjon Cako](https://trello.com/c/Zofgi62R)
+    * [Tajda Kumbulla](https://trello.com/c/77nSmA3q)
+
+***
+
 # WEEK TWO (19/03/2019 - 26/03/2019)
 1.The client was found by Tajda Kumbulla.
 
