@@ -7,7 +7,7 @@
 # WEEK 2 (19 03 2019 26 03 2019)
 *During this week Tajda found the client.
 * We will create an Online Shop Management System 
-* The name of the project will be B3Albania_OSMS.
+* B3Albania_OSMS will be the name of the project.
 * We received the client email and his/her requirements.
 * The requirement specification document was separated to each member.
 * I am going to do the Domain Requirements.
