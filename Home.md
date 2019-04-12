@@ -64,11 +64,11 @@ To see the progress of each member on the task cards you can follow the links be
 4.Tajda opened the trello board which you can find below: [Trello board](https://trello.com/b/Jpmku3GS)
 
 5.The work for the requirement specification document was separated:
-   * Executive summary & Product description **Andi Shalzi **
+   * Executive summary & Product description **Andi Shalzi**
    * Functional Requirements **Greta Daci**
    * Non-Functional requirements **Kendi Hasko & Mario Kcira** 
    * Domain Requirements **Libjon Cako**
-   * User Scenarios **Tajda Kumbulla **
+   * User Scenarios **Tajda Kumbulla**
 
 ***
 
