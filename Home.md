@@ -1,3 +1,44 @@
+# WEEK FIVE (09/04/2019 - 16/04-2019)
+1. We discussed about the pre-tasks that was assigned to each of the group member. Everyone took over to do the task assigned to him. Tajda has updated the tasks in Trello board.
+
+To see the progress of each member on the task cards you can follow the links below:
+        * DFD: [Tajda Kumbulla & Andi Shalzi](https://trello.com/c/00OdAV3u)
+        * ERD: [Libjon Cako & Tajda Kumbulla](https://trello.com/c/h04kPItT)
+        * Activity Diagram: [Andi Shalzi](https://trello.com/c/1t8DvOGa)
+        * Swimlane Diagram: [Greta Daci](https://trello.com/c/bV1NlVPz)
+        * State Diagram: [Kendi Hasko](https://trello.com/c/U1dCpUrz) 
+        * Sequence Diagram: [Tajda Kumbulla](https://trello.com/c/4af41tLX)
+        * Collaboration Diagram:[Mario Kcira](https://trello.com/c/afjkP9Gq)
+        * Class Diagram: [Tajda Kumbulla](https://trello.com/c/aEH3To0o)
+        * Object Diagram: [Andi Shalzi](https://trello.com/c/kZC0N14D)
+        * Component Diagram: [Greta Daci](https://trello.com/c/xqQoyH97)
+        * Deployment Diagram: [Tajda Kumbulla](https://trello.com/c/D9LlZ7bz)
+
+***
+
+# WEEK FOUR (02/04/2019 - 09/04/2019)
+1. We decided to use **Laravel** framework with **MVC pattern** (model view control).
+
+2. We discussed about the schemes and diagrams also made a **pre-separation** of the work for the UML and other diagram design.
+
+3. Each member of the team should study on how Laravel works and also study about the diagrams that are assigned to him in order to see if he/she can deal with building it.
+
+    *   Pre-Tasks (it can be changed next week if any of the members think that could not deal with it):
+        * DFD: Tajda Kumbulla & Andi Shalzi
+        * ERD: Libjon Cako & Tajda Kumbulla
+        * Activity Diagram: Andi Shalzi 
+        * Swimlane Diagram: Greta Daci
+        * State Diagram: Kendi Hasko   
+        * Sequence Diagram: Tajda Kumbulla
+        * Collaboration Diagram: Marjo Kcira
+        * Class Diagram: Tajda Kumbulla
+        * Object Diagram: Andi Shalzi
+        * Component Diagram: Greta Daci
+        * Deployment Diagram: Tajda Kumbulla
+
+
+***
+
 # WEEK THREE (26/03/2019 - 02//04/2019)
 1. We discussed all together for the work each one have done until now for the requirement specification document. 
 
