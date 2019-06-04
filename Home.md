@@ -2,9 +2,13 @@
 1. We discussed about the progress of each member on the work assigned for the diagrams. We discussed each of the diagrams done by each of us one by one, and also comparing the logic if it was the same for all the diagrams. Some changes was made on the existing one and work continued for doing all the diagrams.
 
 2. We started separating the tasks for the code generation:
+
    2.1 Firstly Tajda and Libjon should implement the database in phpMyAdmin.
+
    2.2 Tajda will work on creating the models based on the database
-   2.3 Andi and Tajda will works on Controllers 
+
+   2.3 Andi and Tajda will works on Controllers
+ 
    2.4 Greta & Mario will work on views 
 
 ***
