@@ -1,3 +1,8 @@
+# WEEK SIX (16/04/2019 - 23/04-2019)
+## MIDTERM WEEK!!!
+
+***
+
 # WEEK FIVE (09/04/2019 - 16/04-2019)
 1. We discussed about the pre-tasks that was assigned to each of the group member. Everyone took over to do the task assigned to him. Tajda has updated the tasks in Trello board.
 
