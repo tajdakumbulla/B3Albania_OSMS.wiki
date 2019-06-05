@@ -16,7 +16,6 @@
 
 # WEEK EIGHT(30/04/2019 - 07/05-2019)
 1.This week the focus was on rechecking all the diagrams for the possible changes and give the final touch to them. Also preparing the second Requirement Documentation draft.  
-
 2. On the coding side the database implementation was finished by Tajda & Libjon  and everything was ready starting with models. 
 
 ***
