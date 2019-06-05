@@ -49,7 +49,7 @@ This week, the work was done as following:
 ***
 
 # WEEK 6 (16.04.2019 - 23.04.2019)
-**MIDTERMS WEEK! **
+_**MIDTERMS WEEK **_
 ***
 
 # WEEK 7 (23.04.2019 - 30.04.2019)
