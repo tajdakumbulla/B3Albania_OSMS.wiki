@@ -1,3 +1,14 @@
+# WEEK TEN(14/05/2019 - 21/05-2019)
+1.This week we restructured the first and the second draft based on the professor critics. All the changes needed was made so the drafts was ready for the final Requirement Documentation. 
+   * Draft II was rechecked by Andi, Greta, Libjon & Mario. 
+   * Draft I was rechecked by Tajda.
+
+2. On the other hand on the coding side a big work was made.
+   * Models was finished by Tajda.
+   * Controllers was in developement by Andi & Tajda. 
+ 
+***
+
 # WEEK NINE(07/05/2019 - 14/05-2019)
 1.This week the focus was on submitting  the second Requirement Documentation draft.
 
