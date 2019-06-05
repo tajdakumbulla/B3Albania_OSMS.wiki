@@ -92,7 +92,7 @@ My work done this week:
 # WEEK 12 (28.05.2019 - 04.06.2019)
 Final work done this week:
 
-* The Front-End and Design part was finished.
+* The Front-End and Design part of the code was finished.
 * Done with the meeting report for this week.
 * Upload the software in GitHub.
 
