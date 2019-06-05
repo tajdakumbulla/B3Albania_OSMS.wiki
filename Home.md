@@ -1,3 +1,22 @@
+# WEEK TWELVE(28/05/2019 - 04/06-2019)
+
+1. The software was finished.
+2. Tajda worked on data entry and bugs finding also validation testing.
+3. Team worked on fixing small bugs.
+4. Everything was uploaded on GitHub.  
+5. The software was ready for deployment. 
+
+***
+
+# WEEK ELEVEN(21/05/2019 - 28/05-2019)
+
+1. This week the only focus was on coding and unit testing:
+   * Every feature and functionality (Back-End) for all the user levels was done by Tajda & Andi. 
+   * Front-End and Design was  made by Greta, Libjon, Mario.
+Verification Part was made successfully.
+
+***
+
 # WEEK TEN(14/05/2019 - 21/05-2019)
 
 1. This week we restructured the first and the second draft based on the professor critics. All the changes needed was made so the drafts was ready for the final Requirement Documentation. 
