@@ -64,7 +64,7 @@ This week, my work was done as following:
 # WEEK 8 (30.04.2019 - 07.05.2019)
 My work done this week:
 
-* Started drawing the State diagram on draw.io.
+* Started drawing the State diagrams on draw.io.
 * Swimlane and Component diagrams  are partly finished, only a few things left.
 * Worked on the meeting report.
 
@@ -93,7 +93,7 @@ My work done this week:
 Final work done this week:
 
 * The Front-End and Design part of the code was finished.
-* Done with the meeting report for this week.
+* Done with the meeting report of this week.
 * Upload the software in GitHub.
 
 
