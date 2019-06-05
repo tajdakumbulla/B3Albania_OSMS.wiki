@@ -1,3 +1,26 @@
+# WEEK NINE(07/05/2019 - 14/05-2019)
+1.This week the focus was on submitting  the second Requirement Documentation draft.
+
+  * The draft was ready for submission, work done by:
+       * ERD : Tajda Kumbulla & Libjon Cako
+       * DFD : Andi Shalzi & Tajda Kumbulla
+       * Sequence Diagram, Class Diagram, Deployment Diagram: Tajda Kumbulla
+       * Activity Diagram, Object Diagram : Andi Shalzi
+       * Component Diagram : Tajda Kumbulla & Greta Daci 
+       * State Diagram, Swimlane Diagram : Greta Daci 
+       * Collaboration Diagram : Tajda Kumbulla & Mario Kçira
+
+2. On coding part Tajda has starded with doing the models.
+
+***
+
+# WEEK EIGHT(30/04/2019 - 07/05-2019)
+1.This week the focus was on rechecking all the diagrams for the possible changes and give the final touch to them. Also preparing the second Requirement Documentation draft.  
+
+2. On the coding side the database implementation was finished by Tajda & Libjon  and everything was ready starting with models. 
+
+***
+
 # WEEK SEVEN (23/04/2019 - 30/04-2019)
 1. We discussed about the progress of each member on the work assigned for the diagrams. We discussed each of the diagrams done by each of us one by one, and also comparing the logic if it was the same for all the diagrams. Some changes was made on the existing one and work continued for doing all the diagrams.
 
