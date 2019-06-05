@@ -1,4 +1,5 @@
-# WEEK 1 (12/03/2019 - 19/03/2019)
+# WEEK 1 (12.03.2019 - 19.03.2019)
+
 * In the first week, the group was created and it was chosen Tajda Kumbulla as the team leader.
 * We decided to use "WhatsApp" as a form of communication between us. 
 * There were discussions about the project ideas and how to find a real client to make the project more applicable to others.
@@ -8,7 +9,7 @@
 
 
 
-# WEEK 2 (19/03/2019 - 26/03/2019)
+# WEEK 2 (19.03.2019 - 26.03.2019)
 This week, the work done is described as following:
 
 * After the discussion of the previous week, we decided that we will create an Online Shop Management System which include the e-commerce and the management system.
@@ -21,14 +22,15 @@ This week, the work done is described as following:
 
 
 
-# WEEK 3 (26/03/2019 - 02/04/2019)
+# WEEK 3 (26.03.2019 - 02.04.2019)
+
 * A "Trello"  board was opened in order to organize the work in there.
 * The requirement document was created and finished with the parts that each of the members had to do.
 * I was in charge of doing the **Functional Requirements**, so I did it based in what the cilent requirements were and the document was finished.
 ***
 
 
-# WEEK 4 (02/04/2019 - 09/04/2019)
+# WEEK 4 (02.04.2019 - 09.04.2019)
 This week, the work was done as following:
 
 * It was decided to use Laravel framework with MVC pattern (model view control).
@@ -39,11 +41,66 @@ This week, the work was done as following:
 ***
 
 
-# WEEK 5 (09/04/2019 - 16/04-2019)
+# WEEK 5 (09.04.2019 - 16.04.2019)
 
 * There were discussions about the pre-tasks that are assigned to each of the group member. 
 * The pre-tasks were uploaded to the "Trello" board by Tajda.
 * I read articles on the internet about the swimlane diagram, what is/what is needed for, and now I am working on it.
+***
+
+# WEEK 6 (16.04.2019 - 23.04.2019)
+MIDTERMS WEEK!
+***
+
+# WEEK 7 (23.04.2019 - 30.04.2019)
+This week, my work was done as following:
+
+* New diagrams were assigned to me to work on,** the State diagrams.**
+* I had already started working on the Swimlane diagrams for the 3 users on draw.io platform.
+* Component diagrams until now are done only for 2 users.
+* About the code, it was decided that I and Mario will work on views.
+* I worked on the meeting report of this week.
+
+# WEEK 8 (30.04.2019 - 07.05.2019)
+My work done this week:
+
+* Started drawing the State diagram on draw.io.
+* Swimlane and Component diagrams  are partly finished, only a few things left.
+* Worked on the meeting report.
+
+# WEEK 9 (07.05.2019 - 14.05.2019)
+The work was done as following:
+
+* This week was about completing the second Requirement Specification draft.
+* The diagrams assigned to me, were all finished and uploaded on GitHub.
+* Prepared the meeting report.
+
+# WEEK 10 (14.05.2019 - 21.05.2019)
+Work done this week:
+
+* After some new suggestions, I reworked on the second draft.
+* My work on final Requirement Specification document was mostly done with some changes.
+* Prepared to start working with the code for the next week.
+
+# WEEK 11 (21.05.2019 - 28.05.2019)
+My work done this week:
+
+* Started working on the Front-End part of the code.
+* The design part will be finished till the next week.
+* Finished the meeting report of this week.
+
+# WEEK 12 (28.05.2019 - 04.06.2019)
+Final work done this week:
+
+* The Front-End and Design part was finished.
+* Done with the meeting report for this week.
+* Upload the software in GitHub.
+
+
+
+ 
+
+
 
 
 
