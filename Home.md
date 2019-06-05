@@ -3,6 +3,7 @@
    * Draft II was rechecked by Andi, Greta, Libjon & Mario. 
    * Draft I was rechecked by Tajda.
 
+
 2. On the other hand on the coding side a big work was made.
    * Models was finished by Tajda.
    * Controllers was in developement by Andi & Tajda. 
