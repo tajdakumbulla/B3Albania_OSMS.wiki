@@ -49,13 +49,13 @@ This week, the work was done as following:
 ***
 
 # WEEK 6 (16.04.2019 - 23.04.2019)
-MIDTERMS WEEK!
+** MIDTERMS WEEK! ** 
 ***
 
 # WEEK 7 (23.04.2019 - 30.04.2019)
 This week, my work was done as following:
 
-* New diagrams were assigned to me to work on,** the State diagrams.**
+* New diagrams were assigned to me to work on, ** the State diagrams.**
 * I had already started working on the Swimlane diagrams for the 3 users on draw.io platform.
 * Component diagrams until now are done only for 2 users.
 * About the code, it was decided that I and Mario will work on views.
