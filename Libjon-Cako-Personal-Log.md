@@ -45,3 +45,29 @@
 
 ***
 
+# WEEK 6 (16/04/2019 - 23/04-2019)
+> 1. This week we have midterms to do.
+
+# WEEK 7 (23/04/2019 - 30/04-2019)
+> 1. During this week , we discussed every's members work.
+> 1. We controled every diagram.
+> 1. My duty was to implement database in phpmyadmin.
+
+# WEEK 8 (30/04/2019 - 07/05-2019)
+> 1. This week we rechekced the diagrams and made some changes on it.
+> 1. I and Tajda finished the database implementation.
+
+# WEEK 9 (07/05/2019 - 14/05-2019)
+> 1. We submitted the draft.
+
+# WEEK 10 (14/05/2019 - 21/05-2019)
+> 1. In this week we make some changes in the drafts one and two.
+> 1. I checked the draft 2 and made some changes.
+
+# WEEK 11 (21/05/2019 - 28/05-2019)
+> 1. This week we focused only on the coding and testing.
+> 1. I , Greta and Mario made the front-end and desing .
+
+# WEEK 12 (28/05/2019 - 04/06-2019)
+> 1. We finished the software and everything was uploaded in GITHUB.
+
