@@ -25,3 +25,55 @@ WeeK 5 (09/04/2019 - 16/04-2019)
 
 1. Discussions were made regarding pre-tasks assigned to each of the group members.
 2. I personally read information related to Activity Diagrams.
+
+
+Week 6 (16/04/2019 - 23/04-2019)
+
+1. Midterm Week
+
+
+
+Week 7 (23/04/2019 - 30/04-2019)
+
+1. During this week we discussed about diagrams and the work done so far by the team members.
+2. I have personally worked on Activity diagram and Object diagram.
+3. I was assigned to help other group members to complete their diagram task.
+3. Regarding the code, me and Tajda will support the Controllers part.
+4. I worked on the meeting reports.
+
+
+Week 8 (23/04/2019 - 30/04-2019)
+
+1. The main focus was on diagrams
+2. I did some slight changes regarding Activity and Object diagram and assisted the other group members to complete their 
+   diagram tasks.
+
+
+Week 9 (07/05/2019 - 14/05-2019)
+
+1. All the diagrams were fully completed and submitted on the second draft.
+2. Activity and Object diagram were uploaded to GitHub.
+3. Worked on meeting Reports
+
+
+
+Week 10 (14/05/2019 - 21/05-2019)
+
+1. I rechecked the second draft with other group members before submission.
+2. Me and Tajda started working on controllers.
+
+
+Week 11 (21/05/2019 - 28/05-2019)
+
+1. Me and Tajda started working on Back-End.
+
+
+
+Week 12 (28.05.2019 - 04.06.2019)
+
+1. Finished working on Back-End.
+2. Meeting reports completed
+3. Upload the software on GitHub.
+ 
+
+
